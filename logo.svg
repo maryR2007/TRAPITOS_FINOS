@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60">
+<rect width="200" height="60" rx="12" fill="#fff" />
+<g transform="translate(12,6)">
+<circle cx="26" cy="24" r="18" fill="#b36fa8" opacity="0.95" />
+<path d="M16 20c6-8 20-8 24 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="60" y="36" font-family="Verdana" font-size="18" fill="#2c2c2c">Trapitos Finos</text>
+</g>
+</svg>
